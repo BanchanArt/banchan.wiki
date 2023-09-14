@@ -43,8 +43,8 @@ See [Flyctl Reference Guide](https://fly.io/docs/reference/) for more commands t
 -   [Dev Server Logs on Fly.io](https://fly.io/apps/banchan-dev/monitoring)<sup>[1](#footnote1)</sup>
 -   [Production Server Logs on Fly.io](https://fly.io/apps/banchan-prod/monitoring)<sup>[1](#footnote1)</sup>
 -   [Error Logs on Sentry.io](https://sentry.io/organizations/banchan-art/issues/)<sup>[2](#footnote2)</sup>
--   [Oban Web](https://banchan.art/admin/oban)<sup>[2](#footnote2)</sup>
--   [Phoenix Live Dashboard](https://banchan.art/admin/dashboard/home)<sup>[3](#footnote2)</sup>
+-   [Oban Web](https://banchan.art/admin/oban)<sup>[3](#footnote3)</sup>
+-   [Phoenix Live Dashboard](https://banchan.art/admin/dashboard/home)<sup>[3](#footnote3)</sup>
 
 ## Other Notes
 - Deployment settings exist in `fly.toml`, `mix.exs`, and `Dockerfile` (not to be confused the one in `.devcontainer`, which is for local dev).
@@ -53,8 +53,8 @@ See [Flyctl Reference Guide](https://fly.io/docs/reference/) for more commands t
 
 <sup>Footnotes</sup> <br />
 <sup><a name="footnote1">1:</a></sup> Requires invite to Fly.io <br/>
-<sup><a name="footnote1">2:</a></sup> Requires invite to Sentry.io <br/>
-<sup><a name="footnote2">3:</a></sup> Requires user with dev permissions on production
+<sup><a name="footnote2">2:</a></sup> Requires invite to Sentry.io <br/>
+<sup><a name="footnote3">3:</a></sup> Requires user with dev permissions on production
 
 
 
